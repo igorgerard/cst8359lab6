@@ -1,0 +1,19 @@
+﻿@page
+@model Lab6.Pages.Predictions.CreateModel
+
+<h1>Create Prediction</h1>
+
+<form method="post" enctype="multipart/form-data">
+    <div>
+        <label asp-for="Upload"></label>
+        <input type="file" asp-for="Upload" />
+    </div>
+    <div>
+        <label asp-for="Prediction.Question"></label>
+        <select asp-for="Prediction.Question">
+            <option value="Earth">Earth</option>
+            <option value="Computer">Computer</option>
+        </select>
+    </div>
+    <button type="submit">Upload</button>
+</form>
